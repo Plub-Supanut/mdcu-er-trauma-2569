@@ -4,6 +4,7 @@
   <p><strong>คู่มือปฏิบัติงานบล็อค ER &amp; Trauma</strong> — ตารางเวร เกณฑ์ประเมิน หัตถการ และ checklist ในหน้าเดียว</p>
   <p>
     <a href="https://plub-supanut.github.io/mdcu-er-trauma-2569/"><img src="https://img.shields.io/badge/live-online-8B1E31?style=flat-square" alt="Live site"></a>
+    <a href="https://github.com/Plub-Supanut/mdcu-er-trauma-2569/releases/latest"><img src="https://img.shields.io/github/v/release/Plub-Supanut/mdcu-er-trauma-2569?style=flat-square&label=release" alt="Latest release"></a>
     <a href="https://github.com/Plub-Supanut/mdcu-er-trauma-2569/commits/main"><img src="https://img.shields.io/github/last-commit/Plub-Supanut/mdcu-er-trauma-2569?style=flat-square&label=last%20update" alt="Last commit"></a>
     <img src="https://img.shields.io/badge/static-single%20html-806124?style=flat-square" alt="Static single HTML">
   </p>
@@ -82,4 +83,5 @@ python -m http.server 8080
 
 ## License
 
-เนื้อหาและโค้ด © 2026 Plub-Supanut — ใช้เพื่อการศึกษา
+เนื้อหาและโค้ด © 2026 Plub-Supanut — เผยแพร่ภายใต้ [CC BY-NC-SA 4.0](LICENSE)
+ใช้เพื่อการศึกษา · ห้ามใช้เชิงพาณิชย์ · ต้องอ้างที่มาและใช้สัญญาเดียวกัน
