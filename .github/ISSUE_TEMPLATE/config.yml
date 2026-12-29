@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Project standard
+    url: https://github.com/Plub-Supanut/plub-standard/blob/main/GITHUB_STANDARD.md
+    about: มาตรฐาน README, release, CI และ metadata ที่โปรเจกต์นี้ใช้
+  - name: Live guide
+    url: https://plub-supanut.github.io/mdcu-er-trauma-2569/
+    about: คู่มือฉบับออนไลน์ (ต้นทางข้อมูลที่ใช้จริง)

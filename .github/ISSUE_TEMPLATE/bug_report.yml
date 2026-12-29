@@ -1,0 +1,36 @@
+name: Bug — การแสดงผล / การพิมพ์
+description: หน้าเว็บแสดงผลผิด สารบัญไม่เลื่อน ปุ่มพิมพ์ไม่ทำงาน ฯลฯ
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: สิ่งที่เกิดขึ้น
+      description: อาการที่เห็น และสิ่งที่คาดว่าจะเกิดขึ้น
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: ขั้นตอนทำซ้ำ
+      placeholder: |
+        1. เปิดหน้าเว็บ
+        2. กด ...
+        3. เห็น ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: สภาพแวดล้อม
+      placeholder: "Safari iOS 18 / Chrome 131 Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: แหล่งที่มา
+      placeholder: "GitHub Pages / release v1.0.0 / local clone"
+    validations:
+      required: false

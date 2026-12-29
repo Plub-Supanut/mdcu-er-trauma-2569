@@ -1,0 +1,45 @@
+name: เนื้อหาผิด / ตารางเปลี่ยน
+description: แจ้งข้อมูลในคู่มือ ER & Trauma 2569 ที่ไม่ตรงกับประกาศรายวิชา
+title: "[เนื้อหา] "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ขอบคุณที่ช่วยตรวจครับ — ตารางเวร/กำหนดการอาจเปลี่ยน ให้ยึดประกาศล่าสุดของภาควิชาเป็นหลัก
+        ถ้าเป็นปัญหาการแสดงผลหรือการพิมพ์ ใช้แบบฟอร์ม *Bug* แทน
+  - type: dropdown
+    id: section
+    attributes:
+      label: ส่วนไหนของคู่มือ
+      options:
+        - ภาพรวม 2 วิชา (เกณฑ์ประเมิน/รายละเอียด)
+        - ภาค ก · ER (ตารางเวร/กฎห้องฉุกเฉิน/โซน IPC)
+        - ภาค ข · G-trauma 16A1 (ราวน์/รับเคส/ตารางสอน)
+        - ภาค ค · แผนทบทวน
+        - Checklist / ช่องทางติดต่อ
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: ข้อมูลที่ควรเป็น
+      description: ตอนนี้คู่มือเขียนอะไร และที่ถูกคืออะไร
+      placeholder: "เช่น ตารางเวรกลุ่ม 7–11 เปลี่ยนจากวันอังคารเป็นวันพุธ"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: แหล่งอ้างอิง
+      description: ลิงก์/ชื่อประกาศ หรือวันที่อาจารย์แจ้ง
+      placeholder: "ประกาศภาควิชา วันที่ ... / ประกาศในไลน์รุ่น"
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: การตรวจสอบ
+      options:
+        - label: ฉันไม่ได้แนบชื่อผู้ป่วย HN หรือข้อมูลส่วนตัวใด ๆ
+          required: true
