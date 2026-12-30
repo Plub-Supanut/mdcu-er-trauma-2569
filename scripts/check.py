@@ -106,6 +106,14 @@ def check_manifest() -> None:
             fail(f"site.webmanifest start_url does not resolve to a file: {start_url}")
 
 
+def check_release_notes() -> None:
+    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+    for version in re.findall(r"^##\s+\[?(\d+\.\d+\.\d+)\]?", changelog, re.MULTILINE):
+        notes = ROOT / "docs" / "releases" / f"v{version}.md"
+        if not notes.is_file():
+            fail(f"CHANGELOG lists {version} but docs/releases/v{version}.md is missing")
+
+
 def check_json_files() -> None:
     for path in tracked_files():
         if path.suffix.lower() == ".json" or path.name == "site.webmanifest":
@@ -137,6 +145,7 @@ def main() -> int:
     check_pdf()
     check_og_card()
     check_manifest()
+    check_release_notes()
     check_json_files()
     check_secrets()
 
