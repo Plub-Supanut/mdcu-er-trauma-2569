@@ -97,8 +97,13 @@ def check_manifest() -> None:
         src = icon.get("src", "")
         if not (ROOT / "assets" / src).is_file():
             fail(f"site.webmanifest icon missing: assets/{src}")
-    if not manifest.get("start_url"):
+    start_url = manifest.get("start_url", "")
+    if not start_url:
         fail("site.webmanifest has no start_url")
+    else:
+        target = (ROOT / "assets" / start_url.split("#")[0].split("?")[0]).resolve()
+        if not target.is_file():
+            fail(f"site.webmanifest start_url does not resolve to a file: {start_url}")
 
 
 def check_json_files() -> None:
